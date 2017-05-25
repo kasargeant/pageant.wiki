@@ -1,6 +1,3 @@
-
-## FEATURES
-
 Go on... amaze me!
 
 * Console output is fully-colored... consistent across Node and browsers,
