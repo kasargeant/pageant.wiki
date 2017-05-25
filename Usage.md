@@ -1,5 +1,3 @@
-## USAGE
-
 Pageant can be used as an enhanced console or as a string colorizer.  Or both.
 
 Pageant doesn't care what you use it for - or how you use it! 
@@ -8,7 +6,7 @@ You can import it, rename it, override built-ins or use alongside them.
 
 It has no dependencies other than an internal one to the system console and "plays nicely" with other code.
 
-### As a console drop-in...
+## As a console drop-in...
 
 Completely safe to use with existing code... just import and assign Pageant at the top of your script:-
                         
@@ -58,7 +56,7 @@ console.config.debug = false;
 ```    
    
 
-### As a string colorizer and styler...
+## As a string colorizer and styler...
 
 Pageant doesn't modify JavaScript's built-in string - or any other nastiness!  Instead, it colorizes text by inserting invisible unicode markers to tell the console how to color the text it's working with.
 
