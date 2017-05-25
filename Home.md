@@ -10,8 +10,9 @@ No configuration necessary.
 
 ## CONTENTS
  
-### [About](https://github.com/kasargeant/pageant/wiki/About)
-### [Features](https://github.com/kasargeant/pageant/wiki/Features)
 
+### [Features](https://github.com/kasargeant/pageant/wiki/Features)
+### [Configuration](https://github.com/kasargeant/pageant/wiki/Configuration)
 ### [Usage](https://github.com/kasargeant/pageant/wiki/Usage)
+### [About](https://github.com/kasargeant/pageant/wiki/About)
 ### [FAQ](https://github.com/kasargeant/pageant/wiki/FAQ)
